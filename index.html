@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matez Coffee</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#inicio" class="logo">
+                Matez <span>Coffee</span>
+            </a>
+
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#producto">Producto</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <ul class="acciones">
+                <button class="btn-login" onclick="mostrarLogin()">
+                    Iniciar sesión
+                </button>
+
+                <button class="btn-registro" onclick="mostrarRegistro()">
+                    Registrarse
+                </button>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section id="inicio" class="inicio">
+
+            <div class="inicio-contenido">
+
+                <p class="texto-pequeno">
+                    LLEVANDO NUESTRO AROMA AL MUNDO DIGITAL
+                </p>
+
+                <h1>
+                    Descubre el verdadero
+                    <span>sabor del café</span>
+                </h1>
+
+                <p class="descripcion">
+                    En Matez Coffee queremos compartir contigo
+                    una experiencia llena de aroma y sabor.
+                </p>
+
+                <a href="#producto" class="btn-principal">
+                    Conoce nuestro café
+                </a>
+
+            </div>
+
+            <div class="inicio-imagen">
+                <div class="cafe-visual">
+                    <img src="./img/mc.jpeg" alt="matez coffee">
+                </div>
+
+        </section>
+
+
+        <section id="nosotros" class="nosotros">
+
+            <div class="titulo-seccion">
+
+                <p class="texto-pequeno">CONOCE MAS</p>
+
+                <h2>Sobre Matez Coffee</h2>
+
+            </div>
+
+            <div class="nosotros-contenido">
+
+                <div class="nosotros-texto">
+
+                    <p>
+                        Matez Coffee es un proyecto creado con el
+                        propósito de ofrecer una experiencia especial
+                        alrededor del café.
+                    </p>
+
+                    <p>
+                        Tambien queremos reconocer el esfuerzo de nuestros campesinos, porque detras de cada grano de
+                        cafe hay dedicacion, esfuerzo y muchas manos que hacen posible disfrutar de una taza llena de
+                        sabor
+                    </p>
+
+                </div>
+
+                <div class="nosotros-destacado">
+
+                    <h3>
+                        Una taza, una experiencia.
+                    </h3>
+
+                    <p>
+                        Café seleccionado para disfrutar
+                        momentos especiales.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="proceso" class="proceso">
+
+            <div class="titulo-seccion">
+
+                <p class="texto-pequeno">
+                    DEL CAMPO A TU TAZA
+                </p>
+
+                <h2>Nuestro proceso</h2>
+
+                <p>
+                    Conoce algunas de las etapas del café.
+                </p>
+
+            </div>
+
+            <div class="proceso-contenedor">
+
+                <div class="proceso-card">
+
+                    <div class="numero">01</div>
+
+                    <h3>Cultivo</h3>
+
+                    <p>
+                        El proceso comienza con el cultivo
+                        y cuidado del café.
+                    </p>
+
+                </div>
+
+
+                <div class="proceso-card">
+
+                    <div class="numero">02</div>
+
+                    <h3>Recolección</h3>
+
+                    <p>
+                        Se seleccionan los frutos que están
+                        en las mejores condiciones.
+                    </p>
+
+                </div>
+
+
+                <div class="proceso-card">
+
+                    <div class="numero">03</div>
+
+                    <h3>Secado</h3>
+
+                    <p>
+                        Los granos pasan por un proceso
+                        de secado.
+                    </p>
+
+                </div>
+
+
+                <div class="proceso-card">
+
+                    <div class="numero">04</div>
+
+                    <h3>Tueste y molienda</h3>
+
+                    <p>
+                        El café es tostado y molido para
+                        obtener el producto final.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="producto" class="producto">
+
+            <div class="producto-imagen">
+
+                <div class="cafe-producto">
+                    <img src="./img/mc.jpeg" alt="matez coffee">
+                </div>
+
+            </div>
+
+            <div class="producto-informacion">
+
+                <p class="texto-pequeno">
+                    NUESTRO PRODUCTO ESTRELLA
+
+                </p>
+
+                <h2>Matez Coffee</h2>
+
+                <p>
+                    Disfruta nuestro café y descubre una
+                    experiencia llena de aroma y sabor.
+                </p>
+
+                <div class="precio">
+                    $35.000 COP
+                </div>
+
+                <button class="btn-principal" onclick="comprarCafe()">
+
+                    Comprar ahora
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section id="contacto" class="contacto">
+
+            <div class="titulo-seccion">
+
+                <p class="texto-pequeno">
+                    CONTÁCTANOS
+                </p>
+
+                <h2>Estamos para ayudarte</h2>
+
+                <p>
+                    Si tienes alguna pregunta sobre nuestro café,
+                    puedes comunicarte con nosotros.
+                </p>
+
+            </div>
+
+            <div class="contacto-contenedor">
+
+                <div class="contacto-card">
+                    <h3>Correo</h3>
+                    <p>matezcoffee@gmail.com</p>
+                </div>
+
+                <div class="contacto-card">
+                    <h3>Teléfono</h3>
+                    <p>+57 300 000 0000</p>
+                </div>
+
+                <div class="contacto-card">
+                    <h3>Horario</h3>
+                    <p>Lunes a sábado</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <div id="login" class="modal">
+
+        <div class="modal-contenido">
+
+            <button class="cerrar" onclick="cerrarVentanas()">
+                ×
+            </button>
+
+            <h2>Iniciar sesión</h2>
+
+            <p>Ingresa a tu cuenta de Matez Coffee.</p>
+
+            <form id="formLogin">
+
+                <label for="correoLogin">
+                    Correo electrónico
+                </label>
+
+                <input type="email" id="correoLogin" placeholder="Ingresa tu correo" required>
+
+                <label for="passwordLogin">
+                    Contraseña
+                </label>
+
+                <input type="password" id="passwordLogin" placeholder="Ingresa tu contraseña" required>
+
+                <button type="submit" class="btn-formulario">
+                    Iniciar sesión
+                </button>
+
+            </form>
+
+            <p class="cambiar-formulario">
+
+                ¿No tienes una cuenta?
+
+                <button onclick="mostrarRegistro()">
+                    Regístrate
+                </button>
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div id="registro" class="modal">
+
+        <div class="modal-contenido">
+
+            <button class="cerrar" onclick="cerrarVentanas()">
+                ×
+            </button>
+
+            <h2>Crear cuenta</h2>
+
+            <p>Regístrate en Matez Coffee.</p>
+
+            <form id="formRegistro">
+
+                <label for="nombre">
+                    Nombre
+                </label>
+
+                <input type="text" id="nombre" placeholder="Ingresa tu nombre" required>
+
+
+                <label for="apellido">
+                    Apellido
+                </label>
+
+                <input type="text" id="apellido" placeholder="Ingresa tu apellido" required>
+
+
+                <label for="correoRegistro">
+                    Correo electrónico
+                </label>
+
+                <input type="email" id="correoRegistro" placeholder="Ingresa tu correo" required>
+
+
+                <label for="passwordRegistro">
+                    Contraseña
+                </label>
+
+                <input type="password" id="passwordRegistro" placeholder="Crea una contraseña" required>
+
+
+                <label for="confirmarPassword">
+                    Confirmar contraseña
+                </label>
+
+                <input type="password" id="confirmarPassword" placeholder="Confirma tu contraseña" required>
+
+
+                <button type="submit" class="btn-formulario">
+                    Crear cuenta
+                </button>
+
+            </form>
+
+            <p class="cambiar-formulario">
+
+                ¿Ya tienes una cuenta?
+
+                <button onclick="mostrarLogin()">
+                    Inicia sesión
+                </button>
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+
+        <h2>Matez Coffee</h2>
+
+        <p>
+            El sabor que nos conecta.
+        </p>
+
+        <p>
+            © 2025 Matez Coffee
+        </p>
+
+    </footer>
+
+
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
