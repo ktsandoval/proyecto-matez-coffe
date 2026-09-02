@@ -6,8 +6,13 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #E8D5BE;
+    background-color: #f7f1e8;
     color: #221B16;
+
+    background-image: url('../img/mc1.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 
@@ -107,18 +112,20 @@ section {
 /* INICIO */
 
 .inicio {
-    max-width: 1100px;
-    margin: auto;
+    width: 100%;
     padding: 80px 40px;
 
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 50px;
+
+    background-color: rgba(233, 204, 166, 0.85);
 }
 
 .inicio-contenido {
-    width: 50%;
+    max-width: 600px;
+    width: 100%;
 }
 
 
@@ -141,6 +148,7 @@ section {
 
 
 .descripcion {
+    font-family: 'Mulish', sans-serif;
     margin-bottom: 25px;
     color: #433529;
 }
@@ -204,37 +212,39 @@ section {
 .titulo-seccion h2 {
     font-size: 35px;
     margin-bottom: 15px;
-    color: #221B16;
+    color: #c13d3d;
 }
 
 
-/* NOSOTROS */
+/* SECCION/NOSOTROS */
 
-.nosotros {
-    background-color: #C6B29A;
-}
-
-.nosotros-contenido {
-    max-width: 1000px;
-    margin: auto;
+.nosotros-contenido { 
+    width: 100%;
+    padding: 80px 40px;
 
     display: flex;
-    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    background-image: linear-gradient(rgba(233, 204, 166, 0.9), rgba(230, 224, 217, 0.4)), url('../img/mc1.jpeg');
+    background-size: cover;
+    background-position: center;
 }
 
 .nosotros-texto,
 .nosotros-destacado {
     width: 50%;
-}
+    background-image: li;
+}  
 
 .nosotros-texto p {
     margin-bottom: 15px;
-    color: #33271E;
+    color: #180d04;
 }
 
 .nosotros-destacado {
     background-color: #33271E;
-    color: #E8D5BE;
+    color: #bda384;
 
     padding: 40px;
     border-radius: 10px;
@@ -249,7 +259,7 @@ section {
 /* PROCESO */
 
 .proceso {
-    background-color: #E8D5BE;
+    background-color: rgba(232, 213, 190, 0.85);
 }
 
 .proceso-contenedor {
@@ -312,7 +322,7 @@ section {
 
     padding: 50px;
 
-    background-color: #C6B29A;
+    background-color: rgba(198, 178, 154, 0.85);
     border-radius: 15px;
 
     display: flex;
@@ -371,7 +381,7 @@ section {
 /* CONTACTO */
 
 .contacto {
-    background-color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.9);
 }
 
 .contacto-contenedor {
@@ -619,5 +629,43 @@ footer p {
 
     .acciones {
         flex-direction: column;
+    }
+
+}
+
+    /*BOTON HAMBUERGUESA */
+
+.boton-menu {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    padding: 5px;
+}
+
+.boton-menu span {
+    width: 25px;
+    height: 3px;
+    background-color: #E8D5BE;
+    border-radius: 2px;
+}
+
+@media (max-width: 800px) {
+
+    .boton-menu {
+        display: flex;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .menu.activo {
+        display: flex;
     }
 }
